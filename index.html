@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#24113f"> 
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeHer - Women Safety</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🛡️ SafeHer</div>
+
+<button class="menu-toggle" onclick="toggleMenu()">
+    ☰
+</button>
+
+<nav id="nav">
+    <a href="#tips">Safety Tips</a>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#fake-call">Fake Call</a>
+    <a href="#contact">Contact</a>
+    <a href="#im-safe">I'm Safe</a>
+</nav>
+        <button class="menu" onclick="toggleMenu()">☰</button>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="welcome-banner">
+    <h1>Welcome to SafeHer</h1>
+    <h2>Your Safety, Our Priority</h2>
+    <p>A smart women safety and protection system designed to help you stay connected and prepared.</p>
+</div>
+<p id="connectionStatus" role="status">
+    Checking connection...
+</p>
+            <p class="tag">YOUR SAFETY, OUR PRIORITY</p>
+
+            <h1>You Deserve to Feel Safe. Always.</h1>
+
+            <p class="intro">
+                SafeHer is designed to help women stay
+                connected, protected and prepared
+                during emergency situations.
+            </p>
+
+            <button class="sos" onclick="showSOS()">
+                🆘 SOS EMERGENCY
+            </button>
+
+            <p id="message">
+                In an emergency, call India's emergency number 112.
+            </p>
+        </section>
+
+        <section id="about" class="about">
+            <h2>About SafeHer</h2>
+            <p>
+                SafeHer is a women safety platform that
+                helps users access emergency support,
+                share their location and contact trusted
+                people when they need help.
+            </p>
+        </section>
+        <section id="contacts">
+    <h2>Trusted Emergency Contacts</h2>
+    <p>Add people you trust to contact in an emergency.</p>
+
+    <input type="text" id="contactName"
+        placeholder="Enter contact name">
+
+    <input type="tel" id="contactNumber"
+        placeholder="Enter phone number">
+
+    <button onclick="addContact()">
+        Add Contact
+    </button>
+
+    <div id="contactList"></div>
+    <button onclick="prepareSOSAlert()">
+    🚨 PREPARE SOS ALERT
+</button>
+
+<p id="alertPreview"></p>
+<button onclick="copySOSMessage()">
+    📋 COPY SOS MESSAGE
+</button>
+
+<!-- Offline SOS Storage -->
+<div class="card" id="offlineSOSStorage">
+
+    <h3>💾 Offline SOS Storage</h3>
+
+    <p>
+        Save your prepared SOS message on this device
+        for offline access.
+    </p>
+
+    <button class="call" onclick="saveSOSOffline()">
+        SAVE SOS FOR OFFLINE
+    </button>
+
+    <p id="savedSOSPreview" role="status">
+        No SOS message saved on this device.
+    </p>
+
+    <button onclick="clearSavedSOS()">
+        🗑️ DELETE SAVED SOS
+    </button>
+
+</div>
+
+
+<button class="call" onclick="shareSOSMessage()">
+    📤 SHARE SOS ALERT
+</button>
+
+</section>
+
+        <section id="features" class="features">
+            <h2>Our Safety Features</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <span>🚨</span>
+                    <h3>SOS Alert</h3>
+                    <p>Quick access to emergency assistance.</p>
+                </div>
+
+                <div class="card">
+                    <span>📍</span>
+                    <h3>Live Location</h3>
+                    <p>Share your location with trusted contacts.</p>
+                </div>
+
+                <div class="card">
+                    <span>📞</span>
+                    <h3>Emergency Call</h3>
+                    <p>Quick access to emergency calling.</p>
+                </div>
+
+                <div class="card">
+                    <span>👨‍👩‍👧</span>
+                    <h3>Trusted Contacts</h3>
+                    <p>Keep important contacts easily accessible.</p>
+                </div>
+            </div>
+        </section>
+
+<!-- Safety Tips Section -->
+<section class="features" id="tips">
+
+    <h2>Personal Safety Tips</h2>
+    <p>Simple habits to help you stay safe every day.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <span>🚶‍♀️</span>
+            <h3>Travel Safety</h3>
+            <p>Plan your journey and share your travel plans with someone you trust.</p>
+        </div>
+
+        <div class="card">
+            <span>🌆</span>
+            <h3>Public Safety</h3>
+            <p>Stay aware of your surroundings and choose well-lit public routes.</p>
+        </div>
+
+        <div class="card">
+            <span>🔒</span>
+            <h3>Online Safety</h3>
+            <p>Protect your passwords and avoid sharing personal details publicly.</p>
+        </div>
+
+        <div class="card">
+            <span>📱</span>
+            <h3>Emergency Preparedness</h3>
+            <p>Keep your phone charged and trusted contacts easily accessible.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Fake Call Simulation -->
+<section class="features" id="fake-call">
+
+    <h2>Fake Call Assistance</h2>
+    <p>Use a simulated call screen to practise ending an uncomfortable interaction.</p>
+
+    <div class="cards">
+        <div class="card">
+            <span>📞</span>
+            <h3>Simulated Incoming Call</h3>
+            <p>Open a sample incoming-call screen. No real call is made.</p>
+
+            <button class="call" onclick="startFakeCall()">
+                START FAKE CALL
+            </button>
+
+            <div id="fakeCallScreen" hidden>
+                <h3>📱 Incoming Call Simulation</h3>
+                <p>SafeHer Demo Call</p>
+                <p><strong>This is only a simulation.</strong></p>
+
+                <button class="call" onclick="endFakeCall()">
+                    END SIMULATION
+                </button>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- I'm Safe Feature -->
+<section class="features" id="im-safe">
+
+    <h2>I'm Safe</h2>
+    <p>Let your trusted contacts know that you are safe.</p>
+
+    <div class="cards">
+        <div class="card">
+            <span>💜</span>
+            <h3>Safety Check-In</h3>
+            <p>Share a simple I'm Safe message with someone you trust.</p>
+
+            <button class="call" onclick="shareSafeStatus()">
+                💜 I'M SAFE
+            </button>
+        </div>
+    </div>
+
+</section>
+
+        <section id="contact" class="contact">
+            <h2>Need Emergency Help?</h2>
+            <p>India Emergency Helpline: 112</p>
+            <a href="tel:112" class="call">
+                Call 112
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 SafeHer | Women Safety & Protection</p>
+    </footer>
+
+    <script src="script.js"></script>
+<footer>
+    <h3>SafeHer – Women Safety & Protection</h3>
+    <p>Your safety matters. Stay alert, stay safe.</p>
+    <p>© 2026 SafeHer. All Rights Reserved.</p>
+    <small>
+        Note: This is a student project prototype.
+        It does not automatically contact emergency services.
+    </small>
+</footer>
+</body>
+</html>
+
+<button class="call" onclick="getLocation()">
+    📍 SHARE MY LOCATION
+</button>
+
+<p id="locationResult"></p>

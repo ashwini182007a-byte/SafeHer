@@ -1,0 +1,801 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff7fa;
+    color: #333;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: rgba(23, 20, 55, 0.95);
+    box-shadow: 0 4px 20px rgba(120, 70, 200, 0.35);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+    z-index: 100;
+}
+
+
+
+.logo {
+    font-size: 29px;
+    font-weight: bold;
+    color: #ff5caa;
+    text-shadow: 0 0 8px rgba(255, 92, 170, 0.7),
+                 0 0 18px rgba(194, 24, 91, 0.5);
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 12px #ff5caa,
+                 0 0 25px #c2185b;
+}
+
+
+
+nav a {
+    text-decoration: none;
+    color: #ffffff;
+    margin-left: 25px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background: #c2185b;
+    box-shadow: 0 0 12px #c2185b;
+}
+
+
+.menu {
+    display: none;
+    font-size: 25px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: linear-gradient(135deg, #251044, #49206d, #171735);
+    color: white;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 8px 25px rgba(120,70,200,0.25);
+}
+
+
+.tag {
+    color: #c2185b;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: linear-gradient(135deg, #251044, #49206d, #171735);
+    color: white;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 8px 25px rgba(120,70,200,0.25);
+}
+
+.intro {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.sos {
+    margin: 30px;
+    padding: 20px 45px;
+    background: #e60026;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #e99;
+}
+
+.sos:hover {
+    background: #b00020;
+}
+
+#message {
+    color: #880e4f;
+    font-weight: bold;
+}
+
+.about, .features, .contact {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+h2 {
+    color: #ad1457;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+
+/* SafeHer Feature Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: linear-gradient(145deg, #ffffff, #f5eaff);
+    padding: 30px 18px;
+    border-radius: 18px;
+    border: 1px solid #d8b8f5;
+    box-shadow: 0 5px 18px rgba(100, 50, 150, 0.15);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(120, 70, 200, 0.3);
+}
+
+.card span {
+    font-size: 42px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    color: #8e246b;
+}
+
+.card p {
+    line-height: 1.6;
+    color: #444;
+}
+
+
+.call {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff2878, #c2185b);
+    color: white;
+    text-decoration: none;
+    padding: 15px 38px;
+    border-radius: 30px;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid rgba(255,255,255,0.7);
+    box-shadow: 0 0 15px rgba(255,40,120,0.5);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.call:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255,40,120,0.8);
+}
+
+
+
+/* SafeHer Footer */
+footer {
+    background: linear-gradient(135deg, #17102f, #38205c);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 -5px 18px rgba(100, 50, 150, 0.2);
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        z-index: 10;
+    }
+
+    nav.show {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+#contacts {
+    padding: 40px 20px;
+    text-align: center;
+    background: #fff0f5;
+}
+
+#contacts input {
+    display: block;
+    width: 80%;
+    max-width: 350px;
+    padding: 12px;
+    margin: 12px auto;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#contacts button {
+    padding: 12px 25px;
+    background: #e91e63;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* SAFEHER MODERN DESIGN */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5fc;
+    color: #29213d;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background: #38205c;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    color: white;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #51277c;
+}
+
+button {
+    background: #7938a8;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 8px;
+}
+
+button:hover {
+    background: #51277c;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #d7c8e5;
+    border-radius: 8px;
+}
+
+#contacts {
+    background: #f0e8fa;
+    border-radius: 18px;
+    margin: 20px;
+}
+
+#contactList p {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 10px auto;
+    max-width: 450px;
+}
+
+@media (max-width: 600px) {
+    section {
+        padding: 30px 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    input {
+        width: 85%;
+        box-sizing: border-box;
+    }
+
+    #contacts {
+        margin: 10px;
+    }
+}
+/* SOS EMERGENCY BUTTON */
+
+button[onclick="showSOS()"] {
+    background: #e53955;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 18px 35px;
+    border-radius: 50px;
+    box-shadow: 0 5px 15px rgba(229, 57, 85, 0.3);
+}
+
+button[onclick="showSOS()"]:hover {
+    background: #c62840;
+    transform: scale(1.04);
+}
+/* STRONG SOS BUTTON DESIGN */
+
+button[onclick="showSOS()"] {
+    background: #ff1744 !important;
+    color: white !important;
+    font-size: 24px !important;
+    font-weight: bold !important;
+    padding: 22px 45px !important;
+    border: 3px solid white !important;
+    border-radius: 50px !important;
+    box-shadow: 0 0 20px #ff1744 !important;
+}
+/* FEATURE CARDS DESIGN */
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(60, 30, 90, 0.10);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(60, 30, 90, 0.18);
+}
+/* FEATURE CARDS DESIGN */
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(60, 30, 90, 0.10);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(60, 30, 90, 0.18);
+}
+/* SAFEHER FOOTER */
+
+footer {
+    background: #38205c;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+}
+
+footer h3 {
+    color: white;
+}
+
+footer small {
+    color: #e5d9f0;
+}
+/* SAFEHER WELCOME BANNER */
+
+.welcome-banner {
+    background: linear-gradient(135deg, #38205c, #9b59b6);
+    color: white;
+    padding: 50px 20px;
+    margin: 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(56, 32, 92, 0.2);
+}
+
+.welcome-banner h1,
+.welcome-banner h2 {
+    color: white;
+}
+
+.welcome-banner p {
+    color: white;
+    max-width: 650px;
+    margin: 15px auto;
+}
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px 10px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    .welcome-banner {
+        margin: 10px;
+        padding: 30px 15px;
+    }
+
+    .welcome-banner h1 {
+        font-size: 26px;
+    }
+
+    .welcome-banner h2 {
+        font-size: 20px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+    input {
+        max-width: 100%;
+    }
+
+    footer {
+        padding: 20px 10px;
+    }
+}
+/* MOBILE HAMBURGER MENU */
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+        right: 15px;
+        top: 15px;
+        background: #7938a8;
+        font-size: 22px;
+        padding: 8px 14px;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+    }
+}
+@media (max-width: 600px) {
+    nav.active {
+        background: #38205c !important;
+        color: white !important;
+    }
+
+    nav.active a {
+        color: white !important;
+        background: #38205c !important;
+    }
+}
+
+/* SafeHer Welcome Text */
+.hero p {
+    color: #f3eaff;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+/* SafeHer SOS Button Animation */
+@keyframes sosGlow {
+    0%, 100% {
+        box-shadow: 0 0 12px rgba(255,40,120,0.4);
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(255,40,120,0.8);
+    }
+}
+
+.call {
+    animation: sosGlow 2s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .call {
+        animation: none;
+    }
+}
+
+/* SafeHer Responsive Feature Cards */
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
+
+    .card {
+        padding: 25px 15px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+/* SafeHer About Section */
+.about {
+    background: linear-gradient(135deg, #f8efff, #ffffff);
+    border-top: 1px solid #e5d2f5;
+}
+
+.about h2 {
+    color: #702c9b;
+    font-size: 32px;
+    text-shadow: 0 2px 8px rgba(112, 44, 155, 0.15);
+}
+
+.about p {
+    color: #454052;
+    font-size: 17px;
+    line-height: 1.9;
+    padding: 22px;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #eadcf7;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(100, 50, 150, 0.1);
+}
+
+/* SafeHer Contact Section */
+.contact {
+    background: linear-gradient(135deg, #f3e5ff, #ffffff);
+    border-top: 1px solid #dfc4f5;
+}
+
+.contact h2 {
+    color: #702c9b;
+    font-size: 32px;
+    text-shadow: 0 2px 8px rgba(112, 44, 155, 0.2);
+}
+
+/* Contact text */
+.contact p {
+    color: #454052;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* SafeHer White and Dark Purple Welcome Page */
+
+.hero {
+    background: linear-gradient(135deg, #ffffff, #f3edfa);
+    color: #33145a;
+    text-align: center;
+    padding: 110px 20px;
+    border-bottom: 2px solid #d8c4ed;
+}
+
+.hero h1 {
+    color: #27145a;
+    font-size: 46px;
+    text-shadow: none;
+}
+
+.hero p {
+    color: #51436a;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+/* SafeHer Royal Purple Welcome Page */
+
+.hero {
+    background: linear-gradient(135deg, #32145a, #542580, #251044);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: 46px;
+    text-shadow: 0 0 12px rgba(255,255,255,0.25);
+}
+
+.hero p {
+    color: #f1e7ff;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+/* SafeHer Premium Welcome Design */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #24113F 0%,
+        #45206A 50%,
+        #7542B8 100%
+    );
+    color: #ffffff;
+    text-align: center;
+    padding: 120px 20px;
+    border-bottom: 2px solid #d9b8ff;
+    box-shadow: 0 8px 30px rgba(60, 25, 100, 0.3);
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: 48px;
+    font-weight: bold;
+    text-shadow: 0 3px 15px rgba(255,255,255,0.25);
+    letter-spacing: 1px;
+}
+
+.hero p {
+    color: #F1E8FF;
+    font-size: 19px;
+    line-height: 1.9;
+    max-width: 750px;
+    margin: 0 auto 25px;
+}
+
+/* Glowing Welcome Heading Underline */
+.hero h1::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 4px;
+    margin: 18px auto 0;
+    background: linear-gradient(90deg, #d8b4ff, #ffffff, #d8b4ff);
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(230, 203, 255, 0.8);
+}
+/* SafeHer Mobile Welcome Design */
+@media (max-width: 600px) {
+    .hero {
+        padding: 75px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .call {
+        padding: 13px 25px;
+        font-size: 14px;
+    }
+}
+
+/* SafeHer Connection Status */
+#connectionStatus {
+    display: inline-block;
+    margin: 20px auto;
+    padding: 10px 22px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 30px;
+    background: rgba(255,255,255,0.12);
+    color: #ffffff !important;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+/* SafeHer Connection Status */
+#connectionStatus {
+    display: inline-block;
+    margin: 20px auto;
+    padding: 10px 22px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 30px;
+    background: rgba(255,255,255,0.12);
+    color: #ffffff !important;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
